@@ -1,0 +1,180 @@
+{
+  "id": "suite-129759-blackbattleship",
+  "version": "2.0",
+  "name": "TestSuite_129759",
+  "url": "https://papergames.io",
+  "tests": [
+    {
+      "id": "test-us01",
+      "name": "UserStoryTest1",
+      "commands": [
+        {
+          "id": "us01-cmd-1",
+          "comment": "Aceder a pagina principal da Batalha Naval no papergames.io",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us01-cmd-2",
+          "comment": "Clicar no botao Play vs robot para abrir o pedido de nickname",
+          "command": "click",
+          "target": "xpath=//span[contains(.,'Play vs robot')]",
+          "targets": [
+            ["xpath=//span[contains(.,'Play vs robot')]", "xpath:innerText"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us01-cmd-3",
+          "comment": "Inserir o nickname do jogador no campo de texto",
+          "command": "type",
+          "target": "css=input[formcontrolname='username']",
+          "targets": [
+            ["css=input[formcontrolname='username']", "css:finder"]
+          ],
+          "value": "Aluno129759"
+        },
+        {
+          "id": "us01-cmd-4",
+          "comment": "Confirmar o nickname clicando no botao Continue",
+          "command": "click",
+          "target": "css=button[type='submit']",
+          "targets": [
+            ["css=button[type='submit']", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us01-cmd-5",
+          "comment": "Verificar que o nickname foi aceite e o ecra de jogo carregou",
+          "command": "assertElementPresent",
+          "target": "xpath=//button[contains(.,'Abort game')]",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "test-us03",
+      "name": "UserStoryTest3",
+      "commands": [
+        {
+          "id": "us03-cmd-1",
+          "comment": "Abrir a pagina da Batalha Naval",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us03-cmd-2",
+          "comment": "Selecionar a opcao Play vs robot para iniciar partida contra IA",
+          "command": "click",
+          "target": "xpath=//span[contains(.,'Play vs robot')]",
+          "targets": [
+            ["xpath=//span[contains(.,'Play vs robot')]", "xpath:innerText"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us03-cmd-3",
+          "comment": "Preencher o nickname de visitante",
+          "command": "type",
+          "target": "css=input[formcontrolname='username']",
+          "targets": [
+            ["css=input[formcontrolname='username']", "css:finder"]
+          ],
+          "value": "Jogador129759"
+        },
+        {
+          "id": "us03-cmd-4",
+          "comment": "Submeter o nickname para entrar na sala de jogo contra o robot",
+          "command": "click",
+          "target": "css=button[type='submit']",
+          "targets": [
+            ["css=button[type='submit']", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us03-cmd-5",
+          "comment": "Confirmar que a partida contra o robot iniciou atraves da presenca do botao Abort game",
+          "command": "assertElementPresent",
+          "target": "xpath=//button[contains(.,'Abort game')]",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "test-us07",
+      "name": "UserStoryTest7",
+      "commands": [
+        {
+          "id": "us07-cmd-1",
+          "comment": "Navegar para a pagina de guias e regras dos jogos",
+          "command": "open",
+          "target": "/docs/game-guides/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us07-cmd-2",
+          "comment": "Verificar que o titulo Game Guides esta visivel na pagina",
+          "command": "assertText",
+          "target": "css=h1",
+          "targets": [
+            ["css=h1", "css:finder"]
+          ],
+          "value": "Game Guides"
+        }
+      ]
+    },
+    {
+      "id": "test-us12",
+      "name": "UserStoryTest12",
+      "commands": [
+        {
+          "id": "us12-cmd-1",
+          "comment": "Aceder a pagina do historico de partidas filtrada por Batalha Naval",
+          "command": "open",
+          "target": "/en/match-history?gameType=Battleships",
+          "targets": [],
+          "value": ""
+        },
+        {
+        {
+                  "id": "us12-cmd-2",
+                  "comment": "Confirmar que o cabecalho informa que o utilizador nao esta autenticado",
+                  "command": "assertText",
+                  "target": "css=h1",
+                  "targets": [
+                    ["css=h1", "css:finder"]
+                  ],
+                  "value": "You are not authenticated"
+                }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "default-suite-129759",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "test-us01",
+        "test-us03",
+        "test-us07",
+        "test-us12"
+      ]
+    }
+  ],
+  "urls": [
+    "https://papergames.io"
+  ],
+  "plugins": []
+}
