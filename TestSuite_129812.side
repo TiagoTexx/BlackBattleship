@@ -1,0 +1,354 @@
+{
+  "id": "a0f9bd9c-8066-4061-abeb-1d28031f1b2d",
+  "version": "2.0",
+  "name": "TestSuit_129812",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "cdb85eb5-9755-458e-81cf-9ecc4902ccd2",
+    "name": "UserStoryTest10",
+    "commands": [{
+      "id": "5c8cae98-182e-40d9-8433-a46436f8de10",
+      "comment": "Abri a página do torneio",
+      "command": "open",
+      "target": "/en/t/N5NU-K4q1",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3fee3028-98fb-45d7-b5ae-049be9137513",
+      "comment": "Abri a lista de participantes",
+      "command": "click",
+      "target": "css=.mdc-tab__text-label > span:nth-child(1)",
+      "targets": [
+        ["css=.mdc-tab__text-label > span:nth-child(1)", "css:finder"],
+        ["xpath=//a[@id='mat-tab-link-serverApp2']/span[2]/span/span", "xpath:idRelative"],
+        ["xpath=//span[2]/span/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f9f8f9ed-970a-46cc-a0d1-e9b9543b63a2",
+      "comment": "Cliquei na aba de Overview",
+      "command": "click",
+      "target": "css=*[data-test=\"tab-overview\"]",
+      "targets": [
+        ["css=*[data-test=\"tab-overview\"]", "css:data-attr"],
+        ["id=mat-tab-link-serverApp0", "id"],
+        ["linkText=Overview", "linkText"],
+        ["css=#mat-tab-link-serverApp0", "css:finder"],
+        ["xpath=//a[@id='mat-tab-link-serverApp0']", "xpath:attributes"],
+        ["xpath=//div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Overview')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "63ca7842-5763-47d0-8d02-59539cfd644f",
+      "comment": "Cliquei na aba de partidas",
+      "command": "click",
+      "target": "css=*[data-test=\"tab-matches\"]",
+      "targets": [
+        ["css=*[data-test=\"tab-matches\"]", "css:data-attr"],
+        ["id=mat-tab-link-serverApp1", "id"],
+        ["linkText=Matches", "linkText"],
+        ["css=#mat-tab-link-serverApp1", "css:finder"],
+        ["xpath=//a[@id='mat-tab-link-serverApp1']", "xpath:attributes"],
+        ["xpath=//a[2]", "xpath:position"],
+        ["xpath=//a[contains(.,'Matches')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "eecfd02e-ee5b-4fce-b9f1-155338a62dc1",
+    "name": "UserStoryTest11",
+    "commands": [{
+      "id": "190216b7-a2b0-42da-854d-727e708764d7",
+      "comment": "Abri a página do sistema Ranka",
+      "command": "open",
+      "target": "/en/blog/ranka",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "42b0b466-f4fb-4d0d-bb38-f74fe2288f8f",
+      "comment": "Dei scroll pela página",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "e1689cfc-17b2-4db5-8d86-ccffb1ee87c9",
+    "name": "UserStoryTest15",
+    "commands": [{
+      "id": "4ac6057c-d088-4253-a698-b028b78de896",
+      "comment": "Abri a loja",
+      "command": "open",
+      "target": "/en/shop",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c012ddd6-6d3f-4166-9d57-eae4dc2e46bf",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1550x830",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "60fa276e-300e-48a0-bb57-e39a06455b9f",
+      "comment": "Abri a aba das Coins",
+      "command": "click",
+      "target": "linkText=Coins",
+      "targets": [
+        ["linkText=Coins", "linkText"],
+        ["css=.box-shadow-1:nth-child(1) > .btn", "css:finder"],
+        ["xpath=//a[contains(@href, '/en/shop/virtual-coins')]", "xpath:href"],
+        ["xpath=//div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Coins')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "679d21f8-e2e7-49b8-842f-1c1573f21d7d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.xng-breadcrumb-link",
+      "targets": [
+        ["css=.xng-breadcrumb-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Shop')]", "xpath:link"],
+        ["xpath=(//a[contains(@href, '/en/shop')])[2]", "xpath:href"],
+        ["xpath=//ol/li/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "36103bf2-44e8-4586-be20-0f1c44e60a63",
+      "comment": "Voltei à loja",
+      "command": "click",
+      "target": "css=.xng-breadcrumb-link",
+      "targets": [
+        ["css=.xng-breadcrumb-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Shop')]", "xpath:link"],
+        ["xpath=(//a[contains(@href, '/en/shop')])[2]", "xpath:href"],
+        ["xpath=//ol/li/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8df26ddd-af46-4b97-a411-a3b6b5f8cec0",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Coins",
+      "targets": [
+        ["linkText=Coins", "linkText"],
+        ["css=.box-shadow-1:nth-child(1) > .btn", "css:finder"],
+        ["xpath=//a[contains(@href, '/en/shop/virtual-coins')]", "xpath:href"],
+        ["xpath=//div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Coins')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b5d27083-c257-4f72-a0aa-e894170e5744",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.box-shadow-1:nth-child(2) .w-75",
+      "targets": [
+        ["css=.box-shadow-1:nth-child(2) .w-75", "css:finder"],
+        ["xpath=//img[@alt='Monsters']", "xpath:img"],
+        ["xpath=//div[2]/a/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "78bba2dd-974b-4406-a3c8-b96da6285d4c",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.box-shadow-1:nth-child(2) .w-75",
+      "targets": [
+        ["css=.box-shadow-1:nth-child(2) .w-75", "css:finder"],
+        ["xpath=//img[@alt='Monsters']", "xpath:img"],
+        ["xpath=//div[2]/a/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bd59c137-9b7d-46ad-a5d1-b03ac13e7a61",
+      "comment": "Cliquei na aba dos emojis",
+      "command": "click",
+      "target": "css=.box-shadow-1:nth-child(3) .w-75",
+      "targets": [
+        ["css=.box-shadow-1:nth-child(3) .w-75", "css:finder"],
+        ["xpath=//img[@alt='Emojis']", "xpath:img"],
+        ["xpath=//div[3]/a/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2d3d6656-8021-458b-8c09-0c387f9e52f4",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.xng-breadcrumb-link",
+      "targets": [
+        ["css=.xng-breadcrumb-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Shop')]", "xpath:link"],
+        ["xpath=(//a[contains(@href, '/en/shop')])[2]", "xpath:href"],
+        ["xpath=//ol/li/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e881e82c-4057-4f10-81fe-5ab56bd4c74d",
+      "comment": "Voltei à loja",
+      "command": "click",
+      "target": "css=.xng-breadcrumb-link",
+      "targets": [
+        ["css=.xng-breadcrumb-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Shop')]", "xpath:link"],
+        ["xpath=(//a[contains(@href, '/en/shop')])[2]", "xpath:href"],
+        ["xpath=//ol/li/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "225ec590-5028-41aa-802c-80fee67390c4",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.box-shadow-1:nth-child(2) .w-75",
+      "targets": [
+        ["css=.box-shadow-1:nth-child(2) .w-75", "css:finder"],
+        ["xpath=//img[@alt='Monsters']", "xpath:img"],
+        ["xpath=//div[2]/a/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "664513e9-49c2-4274-b5fc-66447308bbcc",
+      "comment": "Cliquei na aba Monsters",
+      "command": "click",
+      "target": "css=.box-shadow-1:nth-child(2) .w-75",
+      "targets": [
+        ["css=.box-shadow-1:nth-child(2) .w-75", "css:finder"],
+        ["xpath=//img[@alt='Monsters']", "xpath:img"],
+        ["xpath=//div[2]/a/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0c1ab49f-cb42-4a8e-a268-f3cd2910ac19",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.xng-breadcrumb-link",
+      "targets": [
+        ["css=.xng-breadcrumb-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Shop')]", "xpath:link"],
+        ["xpath=(//a[contains(@href, '/en/shop')])[2]", "xpath:href"],
+        ["xpath=//ol/li/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f36f5f08-86ab-4664-baec-58850777183a",
+      "comment": "Voltei à loja",
+      "command": "click",
+      "target": "css=.xng-breadcrumb-link",
+      "targets": [
+        ["css=.xng-breadcrumb-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Shop')]", "xpath:link"],
+        ["xpath=(//a[contains(@href, '/en/shop')])[2]", "xpath:href"],
+        ["xpath=//ol/li/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fd572225-6e4a-4a8a-85f9-974f41a04da4",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Coins",
+      "targets": [
+        ["linkText=Coins", "linkText"],
+        ["css=.box-shadow-1:nth-child(1) > .btn", "css:finder"],
+        ["xpath=//a[contains(@href, '/en/shop/virtual-coins')]", "xpath:href"],
+        ["xpath=//div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Coins')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "4b34384e-ae30-4fba-b419-5b6e49e8bfbc",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=Coins",
+      "targets": [
+        ["linkText=Coins", "linkText"],
+        ["css=.box-shadow-1:nth-child(1) > .btn", "css:finder"],
+        ["xpath=//a[contains(@href, '/en/shop/virtual-coins')]", "xpath:href"],
+        ["xpath=//div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Coins')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "80c6065f-f4a9-43d2-8971-ff7c56bbc30f",
+    "name": "UserStoryTest16",
+    "commands": [{
+      "id": "6c5dad8a-4f86-4195-ac65-58699014e5dc",
+      "comment": "Abri o plano Gruppo",
+      "command": "open",
+      "target": "/en/pricing/gruppo",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b27ef9d4-132d-4ebb-adc5-393222240dcf",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x693",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "681f27b8-6e4c-4c14-bd01-edb6de3c226f",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bfbe4c76-2b2c-481b-9d70-81d89cd83344",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ef9fcdb2-a323-4db5-a7d0-9aa4c4ec368d",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0b78b41a-2615-49b0-93a1-f929da496202",
+      "comment": "",
+      "command": "click",
+      "target": "css=.mat-mdc-tooltip-trigger:nth-child(8) > .tooltip-visual-clue",
+      "targets": [
+        ["css=.mat-mdc-tooltip-trigger:nth-child(8) > .tooltip-visual-clue", "css:finder"],
+        ["xpath=//li[8]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6b4c5293-15e1-47f5-89bc-a29af1e34245",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Remove ads",
+      "targets": [
+        ["linkText=Remove ads", "linkText"],
+        ["css=.col-md-6:nth-child(3) > div:nth-child(2) > .text-reset", "css:finder"],
+        ["xpath=//a[contains(text(),'Remove ads')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/en/pricing/plus')]", "xpath:href"],
+        ["xpath=//div[3]/div[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Remove ads')]", "xpath:innerText"]
+      ],
+      "value": "Cliquei na aba remove ads"
+    }, {
+      "id": "1d2a2de2-4445-4f07-aac8-4ed308c8a180",
+      "comment": "Abri o plano Plus",
+      "command": "open",
+      "target": "/en/pricing/plus",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "7c24b64e-12b9-477b-92d5-030b416a1e23",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["cdb85eb5-9755-458e-81cf-9ecc4902ccd2"]
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
