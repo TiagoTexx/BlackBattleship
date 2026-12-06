@@ -32,3 +32,6 @@
 14. **US14 — Enviar e receber mensagens (*Chat*):** Como utilizador, quero aceder à funcionalidade *Messaging* (`https://papergames.io/en/chat`), para comunicar com outros jogadores e amigos na plataforma.
 15. **US15 — Personalizar perfil na loja (*Shop*):** Como jogador, quero navegar pela loja (`https://papergames.io/en/shop`) e pelas secções de moedas virtuais, *emojis* e avatares, para personalizar a minha aparência e reações durante as partidas. (129812)
 16. **US16 — Consultar planos de subscrição sem publicidade:** Como utilizador frequente, quero consultar os planos *Plus* (`https://papergames.io/en/pricing/plus`) e *Gruppo* (`https://papergames.io/en/pricing/gruppo`), para conhecer as vantagens de remoção de anúncios e funcionalidades adicionais. (129812)
+
+##Video youtube
+https://youtu.be/M1qfd4f_-Dg
