@@ -1,0 +1,205 @@
+{
+  "id": "2a6cd703-574d-4928-a287-47b0da455653",
+  "version": "2.0",
+  "name": "TestSuite_129811",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "400b8dba-0889-4c25-97a5-0c2cbd5b9e56",
+    "name": "UserStoryTest4",
+    "commands": [{
+      "id": "52a7c248-cbf5-486d-a1d2-cd5c2a0fbd48",
+      "comment": "Abrir pagina inicial do Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f07ed0ef-11e0-47d2-8844-dd5c2284f6ff",
+      "comment": "Definir dimensao da janela do navegador",
+      "command": "setWindowSize",
+      "target": "1294x1392",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1d3c9bf6-63cf-431b-b20c-98555a936661",
+      "comment": "Selecionar opcao jogar com um amigo",
+      "command": "click",
+      "target": "css=.w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "97ecf504-2a07-42f8-ade0-526eb19803a8",
+      "comment": "Introduzir nickname do jogador",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "nik"
+    }, {
+      "id": "1a1aeaff-b306-4dea-b408-0bd7e9fb5810",
+      "comment": "Confirmar nickname e criar sala privada",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "02a3fdbb-19d9-4cb7-8867-45cdaf491231",
+      "comment": "Copiar link de convite gerado para a sala",
+      "command": "click",
+      "target": "css=.copy-text > span",
+      "targets": [
+        ["css=.copy-text > span", "css:finder"],
+        ["xpath=//div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'https://papergames.io/en/r/breusSuNh/13')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "26f93602-6831-4c7b-a6fa-e43ba7214243",
+    "name": "UserStoryTest6",
+    "commands": [{
+      "id": "0b357426-1f5e-4a5b-8485-476d5db17c05",
+      "comment": "Abrir pagina inicial do Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "53b5c3ad-f12a-495d-945e-2a106d04eed4",
+      "comment": "Definir dimensao da janela do navegador",
+      "command": "setWindowSize",
+      "target": "1294x1392",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5954b2e5-cf0e-4694-95b9-959b0253176a",
+      "comment": "Iniciar partida contra o robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6e2df55f-8ddc-4817-8413-f099f6a8f638",
+      "comment": "Efetuar primeiro disparo na celula (3,3) da grelha adversaria",
+      "command": "click",
+      "target": "css=.cell-3-3 .circle",
+      "targets": [
+        ["css=.cell-3-3 .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7d787e29-8706-4922-a2a1-635bf44cc960",
+      "comment": "Efetuar segundo disparo na celula (4,4) da grelha adversaria",
+      "command": "click",
+      "target": "css=.cell-4-4 .circle",
+      "targets": [
+        ["css=.cell-4-4 .circle", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "7242de05-c1f8-4c82-83f1-77c956789a58",
+    "name": "UserStoryTest2",
+    "commands": [{
+      "id": "9e96b416-cf2a-4dcf-8e68-894fefe544f4",
+      "comment": "Abrir pagina inicial do Batalha Naval",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6d8a42c0-7766-4e0b-a353-90cdaf62deba",
+      "comment": "Definir dimensao da janela do navegador",
+      "command": "setWindowSize",
+      "target": "1294x1392",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b52d25a6-8433-4f8b-bc2e-1c1a27420c32",
+      "comment": "Selecionar opcao partida rapida online",
+      "command": "click",
+      "target": "css=.fs-090:nth-child(2)",
+      "targets": [
+        ["css=.fs-090:nth-child(2)", "css:finder"],
+        ["xpath=//span/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2c93e0c8-d008-4d37-bcdc-f73353909359",
+      "comment": "Introduzir nickname do jogador",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "nik"
+    }, {
+      "id": "9b172792-3e03-4251-aeef-2e4b961fe087",
+      "comment": "Confirmar entrada na fila de jogo online",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "08f5645b-7529-4436-bcdd-be413ed56166",
+    "name": "UserStoryTest9",
+    "commands": [{
+      "id": "6c390032-50a6-4d65-85ea-451cfead57f3",
+      "comment": "Abrir pagina de consulta dos meus torneios",
+      "command": "open",
+      "target": "https://papergames.io/en/t/my-tournaments",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9f84b210-1a23-4c88-9b11-7e34a1c90822",
+      "comment": "Aceder ao conteudo principal dos torneios",
+      "command": "click",
+      "target": "css=main",
+      "targets": [
+        ["css=main", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "197920d9-2b33-4f32-b20c-fee3d9fa2ad6",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": [
+      "400b8dba-0889-4c25-97a5-0c2cbd5b9e56",
+      "26f93602-6831-4c7b-a6fa-e43ba7214243",
+      "7242de05-c1f8-4c82-83f1-77c956789a58",
+      "08f5645b-7529-4436-bcdd-be413ed56166"
+    ]
+  }],
+  "urls": ["https://papergames.io"],
+  "plugins": []
+}
