@@ -34,4 +34,5 @@
 16. **US16 — Consultar planos de subscrição sem publicidade:** Como utilizador frequente, quero consultar os planos *Plus* (`https://papergames.io/en/pricing/plus`) e *Gruppo* (`https://papergames.io/en/pricing/gruppo`), para conhecer as vantagens de remoção de anúncios e funcionalidades adicionais. (129812)
 
 ##Video youtube
+
 https://youtu.be/M1qfd4f_-Dg
