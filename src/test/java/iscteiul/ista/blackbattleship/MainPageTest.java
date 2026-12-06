@@ -27,7 +27,7 @@ public class MainPageTest {
         driver.get("https://www.jetbrains.com/");
         
         mainPage = new MainPage(driver);
-        mainPage.closePopUp();
+        //mainPage.closePopUp();
     }
 
     @AfterEach
